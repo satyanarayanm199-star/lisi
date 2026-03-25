@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Somyashree(Lisi)</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #ffecd2, #fcb69f);
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+        }
+
+        h1 {
+            color: #c62828;
+            margin-top: 50px;
+            font-size: 60px;
+            text-shadow: 2px 2px #ff9a8b;
+        }
+
+        .cake {
+            width: 200px;
+            margin: 50px auto;
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        .cake:before {
+            content: "";
+            width: 0;
+            height: 0;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-top: 50px solid #fff;
+            position: absolute;
+            top: -50px;
+            left: 0;
+        }
+
+        .balloon {
+            width: 100px;
+            height: 140px;
+            background-color: #ff5252;
+            border-radius: 50% 50% 50% 50%;
+            margin: 0 auto;
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .balloon:after {
+            content: "";
+            width: 4px;
+            height: 60px;
+            background: #333;
+            position: absolute;
+            bottom: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-100px); opacity: 1; }
+            100% { transform: translateY(500px); opacity: 0; }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+
+        .message {
+            margin-top: 30px;
+            font-size: 24px;
+            color: #333;
+            background-color: #fff;
+            padding: 15px 30px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .message.hidden {
+            display: none;
+        }
+
+        .click-here {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            background-color: #c62828;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .click-here:hover {
+            background-color: #a31616;
+        }
+flower {
+        position: absolute;
+        top: -50px;
+        width: 30px;
+        height: 30px;
+        background: url('https://example.com/flower.png') no-repeat center center;
+        background-size: contain;
+        animation: fall 4s ease-in infinite;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(-100px); opacity: 1; }
+        100% { transform: translateY(600px); opacity: 0; }
+    }
+</style>
+
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday Somyashree</h1>
+    <div class="cake"></div>
+    <div class="balloon"></div>
+<div class="flower" style="left: 10%; animation-delay: 0s;"></div>
+<div class="flower" style="left: 30%; animation-delay: 1s;"></div>
+<div class="flower" style="left: 50%; animation-delay: 2s;"></div>
+<div class="flower" style="left: 70%; animation-delay: 3s;"></div>
+<div class="flower" style="left: 90%; animation-delay: 0.5s;"></div>
+    <a href="#" class="click-here" onclick="showMessage()">Click Here</a>
+    <div class="message hidden" id="secretMessage">
+        😔Sorry tate sabubele mun bhul bujhichi.Tate Sina tk pade tana kari kahidia kintu mun pachare realize kare.mo dhana tate agaru jetiki bhalapauthili ebe bi setiki bhalapauchi.TU MO LIFE RE ASINU TA TU MO LIFE HEIJAICHU.LOVE YOU SO MUCH 💖 </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById('secretMessage').classList.remove('hidden');
+        }
+
+        // Optionally, you can add falling flowers animation here, or other complex animations if you wish.
+    </script>
+</body>
+</html>
